@@ -1,1 +1,1 @@
-* Insure no personal information was uploaded in the file name and in the id table.
+[-] Insure no personal information was uploaded in the file name and in the id table.
